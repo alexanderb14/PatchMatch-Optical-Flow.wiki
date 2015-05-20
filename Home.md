@@ -1,4 +1,4 @@
-Here are the results of the middlebury dataset.
+Here are the results of PatchMatch algorithm implementation on the middlebury dataset.
 For the first images CrossCorrelationNormalized, for the second images SumOfSquaredDifferences have been utilized.
 
 ***
